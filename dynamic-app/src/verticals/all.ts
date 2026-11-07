@@ -5,9 +5,9 @@ export const VERTICALS: Vertical[] = [
     id: "cafe", label: "Cafe", labelAr: "كافيه", brand: { name: "Your Cafe", nameAr: "كافيهك" },
     primary: "31 88% 55%", itemWord: { en: "Drink or snack", ar: "مشروب أو سناك" },
     menu: {
-      hot: c("Hot Drinks", "مشروبات ساخنة", [["espresso", "Espresso", "إسبريسو", 45], ["latte", "Latte", "لاتيه", 70, true], ["tea", "Tea", "شاي", 30]]),
-      cold: c("Cold Drinks", "مشروبات باردة", [["iced-latte", "Iced Latte", "آيس لاتيه", 80, true], ["lemonade", "Lemonade", "ليمونادة", 55]]),
-      bites: c("Bites", "سناكس", [["croissant", "Croissant", "كرواسون", 60], ["cake", "Cake Slice", "قطعة كيك", 75]]),
+      hot: c("Hot Drinks", "مشروبات ساخنة", [["espresso", "Espresso", "إسبريسو", 55], ["flat-white", "Flat White", "فلات وايت", 85, true], ["cappuccino", "Cappuccino", "كابتشينو", 80], ["turkish", "Turkish Coffee", "قهوة تركي", 50], ["tea", "Tea", "شاي", 35], ["hibiscus", "Hot Karkade", "كركديه ساخن", 40]]),
+      cold: c("Cold Drinks", "مشروبات باردة", [["iced-spanish", "Iced Spanish Latte", "آيس سبانش لاتيه", 95, true], ["iced-latte", "Iced Latte", "آيس لاتيه", 80], ["mint-lemonade", "Mint Lemonade", "ليمون بالنعناع", 65], ["orange", "Fresh Orange", "عصير برتقال", 70], ["iced-karkade", "Iced Karkade", "كركديه مثلج", 60]]),
+      bites: c("Bites", "سناكس", [["croissant", "Butter Croissant", "كرواسون بالزبدة", 60], ["pistachio-roll", "Pistachio Roll", "رول فستق", 90, true], ["cheesecake", "Cheesecake Slice", "تشيز كيك", 95], ["feteer", "Honey Feteer", "فطير بالعسل", 120], ["brownie", "Brownie", "براوني", 70]]),
     },
     staff: sampleStaff("Barista", "باريستا"),
   },
