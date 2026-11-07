@@ -12,6 +12,14 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "src"),
+      // VITE_DEMO=1 builds run with no backend (in-memory data), for previews and sales demos.
+      ...(process.env.VITE_DEMO
+        ? {
+            "firebase/app": path.resolve(import.meta.dirname, "src/demo/firebase-app.ts"),
+            "firebase/auth": path.resolve(import.meta.dirname, "src/demo/firebase-auth.ts"),
+            "firebase/database": path.resolve(import.meta.dirname, "src/demo/firebase-database.ts"),
+          }
+        : {}),
     },
     dedupe: ["react", "react-dom"],
   },
