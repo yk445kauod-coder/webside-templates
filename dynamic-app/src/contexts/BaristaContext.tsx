@@ -22,7 +22,7 @@ const BaristaContext = createContext<BaristaContextType | null>(null);
 export function BaristaProvider({ children }: { children: ReactNode }) {
   const [persona] = useState<BaristaPersona>("female");
   const [baristaName, setBaristaName] = useState("Zura");
-  const [baristaAvatar, setBaristaAvatar] = useState("https://api.dicebear.com/7.x/avataaars-neutral/svg?seed=Zura&backgroundColor=c0aede&clothingColor=5d3e6e&skinColor=f5d0c5&hairColor=4a3728&topType=LongHairStraight");
+  const [baristaAvatar, setBaristaAvatar] = useState(`${import.meta.env.BASE_URL}barista.svg`);
   const [instagram, setInstagram] = useState("@yourhandle");
   const [cafeInfo, setCafeInfo] = useState({
     name: "Your Cafe & Restaurant",

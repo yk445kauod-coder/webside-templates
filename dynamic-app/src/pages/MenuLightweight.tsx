@@ -57,6 +57,9 @@ const CATS = [
   { id: "new_items",        emoji: "🆕",  en: "New",                 ar: "جديد"            },
   { id: "fries",            emoji: "🍟",  en: "Fries",               ar: "فرايز"           },
   { id: "appetizers",       emoji: "🍢",  en: "Appetizers",         ar: "مقبلات"          },
+  { id: "hot",              emoji: "☕",  en: "Hot Drinks",          ar: "مشروبات ساخنة"    },
+  { id: "cold",             emoji: "🧊",  en: "Cold Drinks",         ar: "مشروبات باردة"    },
+  { id: "bites",            emoji: "🥐",  en: "Bites",               ar: "سناكس"           },
   { id: "mojitos",          emoji: "🍹",  en: "Mojitos",             ar: "موجيتو"          },
   { id: "mocktails",        emoji: "🍸",  en: "Mocktails",           ar: "موكتيل"          },
   { id: "soups",            emoji: "🍲",  en: "Soup",                ar: "شوربة"           },
@@ -92,6 +95,9 @@ const CATS = [
 ];
 
 const CAT_ALIASES: Record<string, string[]> = {
+  hot:            ["hot", "Hot Drinks"],
+  cold:           ["cold", "Cold Drinks"],
+  bites:          ["bites", "Bites"],
   recommended:    ["recommended"],
   new_items:      ["new_items"],
   fries:          ["fries"],
@@ -207,8 +213,8 @@ const MenuItemCard = memo(({
               decoding="async"
             />
           ) : (
-            <div className="w-full h-full flex items-center justify-center">
-              <span className="text-4xl opacity-40">{cat?.emoji || "🍽️"}</span>
+            <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-primary/20 via-primary/10 to-transparent">
+              <span className="text-5xl opacity-80 drop-shadow-sm">{cat?.emoji || "🍽️"}</span>
             </div>
           )}
 
