@@ -11,8 +11,12 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#14b8a6">WT</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#14b8a6" opacity="0.55"/>
+    <g transform="rotate(-8 60 70)"><rect x="20" y="34" width="62" height="76" rx="7" fill="none" stroke="#14b8a6" stroke-width="7" opacity="0.45"/></g>
+    <g transform="rotate(-3 64 68)"><rect x="30" y="28" width="62" height="76" rx="7" fill="none" stroke="#14b8a6" stroke-width="7" opacity="0.7"/></g>
+    <path d="M44 22 H86 L108 44 V104 H44 Z" fill="none" stroke="#14b8a6" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M86 22 V44 H108" fill="none" stroke="#14b8a6" stroke-width="6"/>
+    <rect x="56" y="58" width="34" height="7" rx="3.5" fill="#5eead4"/>
+    <rect x="56" y="74" width="24" height="7" rx="3.5" fill="#5eead4"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">WebSide Kit</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#14b8a6">white-label site templates</text>
