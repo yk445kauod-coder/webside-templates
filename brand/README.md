@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-The stack family again: the layer a site starts from.
+Lettermark `WT`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 
