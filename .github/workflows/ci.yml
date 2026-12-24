@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: dynamic-app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: dynamic-app/package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npx tsc -p tsconfig.json --noEmit
+      - name: Build the default vertical
+        run: npm run build
+      - name: Build a second vertical in demo mode
+        run: npm run build
+        env:
+          VITE_VERTICAL: salon
+          VITE_DEMO: '1'
